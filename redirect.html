@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Yönlendiriliyor...</title>
+    <script>
+        var lat = "41.4295669";
+        var lng = "27.0925092";
+
+        var isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+        var isAndroid = /Android/i.test(navigator.userAgent);
+
+        if (isIOS) {
+            window.location.href = "http://maps.apple.com/?daddr=" + lat + "," + lng;
+        } else if (isAndroid) {
+            window.location.href = "https://www.google.com/maps/dir/?api=1&destination=" + lat + "," + lng;
+        } else {
+            window.location.href = "https://www.google.com/maps/search/?api=1&query=" + lat + "," + lng;
+        }
+    </script>
+</head>
+
+<body>
+    Yönlendiriliyor...
+</body>
+
+</html>
